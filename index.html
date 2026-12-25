@@ -5,52 +5,49 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="Yifan Cheng — Applied Mathematics and Statistics undergraduate interested in offline reinforcement learning."
+      content="Yifan Cheng is an undergraduate at Stony Brook University studying long-term memory, retrieval, and reasoning in large language models."
     />
     <title>Yifan Cheng | Stony Brook University</title>
-    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <!--
-      This site intentionally uses plain HTML and CSS.
-      To update it later, edit only the text and links in this file.
-    -->
     <div class="page">
+      <!-- PROFILE: edit your name, degree, university, and links here. -->
       <aside class="profile">
-        <img
-          class="portrait"
-          src="/images/photo.jpg"
-          alt="Yifan Cheng"
-        />
-
-        <h1>Yifan Cheng</h1>
-        <p class="chinese-name">程逸凡</p>
-        <!-- PROFILE: edit your name, degree, university, and links here. -->
-        <p class="role">
-          Undergraduate Student in<br />
-          Applied Mathematics and Statistics
-        </p>
-        <p class="affiliation">Stony Brook University</p>
+        <div class="identity">
+          <img
+            class="portrait"
+            src="images/photo.jpg"
+            width="1205"
+            height="1205"
+            alt="Yifan Cheng"
+          />
+          <div>
+            <h1>Yifan Cheng <span lang="zh-Hans">程逸凡</span></h1>
+            <p class="role">Undergraduate Student<br />Applied Mathematics and Statistics</p>
+            <p class="affiliation">Stony Brook University</p>
+          </div>
+        </div>
 
         <div class="contact">
           <a href="mailto:yifan.cheng@stonybrook.edu">Email</a>
           <a href="https://github.com/cyfan688">GitHub</a>
           <a href="https://www.linkedin.com/in/yifan-cheng-9a0590388/">LinkedIn</a>
-          <a href="https://leetcode.cn/u/kai-chu-tou-zi/">LeetCode</a>
           <!--
             CV: upload your PDF to files/Yifan_Cheng_CV.pdf, then add:
-            <a href="/files/Yifan_Cheng_CV.pdf">CV</a>
+            <a href="files/Yifan_Cheng_CV.pdf">CV</a>
           -->
         </div>
 
-        <nav class="site-index" aria-label="Page sections">
+        <nav class="site-index" aria-label="On this page">
           <p class="site-index-title">On this page</p>
           <a href="#about">About Me</a>
-          <a href="#education"> Education </a>
           <a href="#research-interests">Research Interests</a>
-          <a href="#research motivation">Research Motivation</a>
+          <a href="#research-experience">Research Experience</a>
+          <a href="#education">Education</a>
           <a href="#projects">Projects &amp; Notes</a>
-          <a href="#Personal">Personal ideas: conceptual connection</a>
+          <a href="#research-motivation">Research Motivation</a>
+          <a href="#conceptual-connections">Conceptual Connections</a>
         </nav>
       </aside>
 
@@ -59,83 +56,65 @@
         <section id="about">
           <h2>About Me</h2>
           <p>
-            I am a third-year undergraduate student majoring in
-            <strong>Applied Mathematics and Statistics (AMS)</strong> at
-            <a href="https://www.stonybrook.edu/">Stony Brook University</a>
-            after completing two years of study at
-            <a href="https://www.ahu.edu.cn/">Anhui University</a>. 
-          <p> 
-            Now I am advised by <a href="https://sites.google.com/stonybrook.edu/jianli/">Jian Li</a>, focusing on 
-            <strong>long-term memory in large language models (LLMs)</strong>, particularly the interplay between retrieval and reasoning.
-            I am also interested in <strong>continual learning</strong> and how language models can 
-            adapt to new information while retaining previously acquired knowledge.
+            I am a third-year undergraduate studying <strong>Applied Mathematics and Statistics</strong>
+            at <a href="https://www.stonybrook.edu/">Stony Brook University</a>.
+            I spent my first two years at <a href="https://www.ahu.edu.cn/">Anhui University</a>.
           </p>
           <p>
-            As I am still at an early stage of my research journey, I am building a foundation by reproducing 
-            classic reinforcement learning algorithms and reading relevant textbooks and
-            research papers. On my GitHub profile, I share study notes
-            and implementations of several foundational algorithms.
+            I work with <a href="https://sites.google.com/stonybrook.edu/jianli/">Prof. Jian Li</a>
+            on <strong>long-term memory in large language models (LLMs)</strong>.
+            I study how models retrieve details from earlier conversations and use
+            them to reason about new questions.
           </p>
-        </section>
-
-        <section id = "education">
-          <h2> Education </h2>
-          <ul>
-            <li>Anhui University 2024.09-2026.07</li>
-            <li>Stony Brook University 2026.07- present</li>
-          </ul>
+          <p>
+            I am also interested in continual learning, especially how models can
+            incorporate new information while retaining what they have already learned.
+          </p>
         </section>
 
         <!-- INTERESTS: keep this list short and update it as your focus develops. -->
         <section id="research-interests">
           <h2>Research Interests</h2>
-          <ul>
-            <li>LLM Memory and Reasoning</li>
+          <ul class="interests">
+            <li>LLM Memory, Retrieval, and Reasoning</li>
             <li>Continual Learning</li>
-            <li>Deep Reinforcement Learning</li>
+            <li>Reinforcement Learning</li>
           </ul>
         </section>
 
-        <section id = "research motivation">
-          <h2> Research motivation </h2>
-          <p>
-            I was initially interested in large language models (LLMs) because of their rapid development and remarkable potential.
-            When I was a teenager, I often encountered difficult questions or became curious about phenomena
-            that I could not explain. Because I was somewhat shy about asking teachers questions,
-            I usually tried to find answers on my own. LLM chatbots appeared to 
-            be valuable tools because they could provide immediate explanations and help me explore unfamiliar topics.
-          </p>
-          <p>
-            Over time, however, I also began to recognize their limitations. LLMs generate responses
-             based primarily on the results learned from existing data. They can organize and combine knowledge 
-            without understanding what it actually means. Similarly, receiving a fluent answer does not necessarily mean that 
-            the user understands the underlying concepts or mechanisms.
-            People may rely on LLMs and therefore get an illusion.
-          </p>
-          <p>
-            Nevertheless, I believe that LLMs definitely can help reduce educational inequality. I grew up in Huangshan,
-            a city with relatively limited economic and educational resources. People there work hard while often receiving fewer opportunities,
-            and I deeply admire their diligence and optimism toward life. 
-            For motivated students who lack access to strong educational support, AI can serve as a patient and accessible tutor.
-          </p>
-          <p>
-            My interest in reinforcement learning began when I watched a video on Bilibili in which a 
-            developer used RL to accomplish a game. Watching the agent learn through repeated
-            trial and error and eventually break human records left a strong impression on me. I later explored applications of RL in robotics, 
-            games, healthcare, industrial control, and the training and alignment of LLMs. 
-            More recently, I have also seen developers train RL agents to play online games and livestream their behavior. Watching these agents learn, fail,
-            and gradually improve is both technically fascinating and genuinely entertaining.
-          </p>
-          <p>
-            So I think, maybe it really is different; maybe it really can surpass the limits of humans.
-          </p>
-          <p>
-            I am particularly interested in offline reinforcement learning because it addresses situations in which real-world experimentation is expensive,
-            risky, or impractical. Instead of repeatedly collecting new samples, an offline RL agent must learn from previously collected experience.
-            Such settings are common in industrial production, healthcare, 
-            and other real-world domains where data collection can be difficult or costly. Therefore, 
-            I believe that offline RL addresses an important problem with substantial practical value.
-          </p>
+        <section id="research-experience">
+          <h2>Research Experience</h2>
+          <article>
+            <h3>Long-Term Memory and Reasoning in LLMs</h3>
+            <p class="byline">Undergraduate Researcher · Advised by Prof. Jian Li</p>
+            <p>
+              When an LLM gets a question about a past conversation wrong, did the
+              retriever miss a key detail? Can the model answer correctly if it sees
+              all the relevant evidence?
+            </p>
+            <p>
+              I compare sparse (BM25), dense, and hybrid retrieval on a subset of
+              LongMemEval-S. I measure how often each method retrieves all the
+              conversations needed to answer a question. For selected errors, I
+              repeat the test with the supporting conversations supplied directly
+              and check whether the model answers correctly.
+            </p>
+            <a href="https://github.com/cyfan688/CL_detailed/tree/main/LongmemEval">Code &amp; experiments</a>
+          </article>
+        </section>
+
+        <section id="education">
+          <h2>Education</h2>
+          <ul class="education">
+            <li>
+              <strong>Stony Brook University</strong>
+              <span><time datetime="2026-07">Jul 2026</time> – Present</span>
+            </li>
+            <li>
+              <strong>Anhui University</strong>
+              <span><time datetime="2024-09">Sep 2024</time> – <time datetime="2026-07">Jul 2026</time></span>
+            </li>
+          </ul>
         </section>
 
         <!--
@@ -155,75 +134,68 @@
         <!-- PROJECTS: duplicate an article block whenever you add a project. -->
         <section id="projects">
           <h2>Projects &amp; Notes</h2>
-
+          <article class="item">
+            <h3><a href="https://github.com/cyfan688/RL-Lab">RL Lab</a></h3>
+            <p>Implementations of PPO and DQN with notes on training and evaluation.</p>
+          </article>
           <article class="item">
             <h3>
-              <a href="https://github.com/cyfan688/CL_detailed"> Continual Learning</a>
+              <a href="https://github.com/cyfan688/reinforcement-learning-notes">Reinforcement Learning Notes</a>
             </h3>
+            <p>Handwritten notes on reinforcement learning concepts, derivations, and implementation details.</p>
+          </article>
+          <article class="item">
+            <h3>
+              <a href="https://github.com/cyfan688/Machine_Learning_note">Machine Learning Notes</a>
+            </h3>
+            <p>My notes on topics including the Adam optimizer, Transformers, and dense passage retrieval.</p>
+          </article>
+          <p class="practice">I also practice algorithms on <a href="https://leetcode.cn/u/kai-chu-tou-zi/">LeetCode</a>.</p>
+        </section>
+
+        <section id="research-motivation">
+          <h2>Research Motivation</h2>
+          <p>
+            Growing up in Huangshan, China, I was often too shy to ask my teachers
+            questions. I spent a lot of time looking for explanations on my own.
+            That experience made me interested in how AI tutors could help students
+            who have limited access to one-on-one support.
+          </p>
+          <p>
+            What should a tutor remember from one lesson to the next? I would want
+            it to remember which example helped me understand a difficult concept
+            and to notice when I no longer needed that example. That is one reason
+            I study how models use past conversations as people learn and change.
+          </p>
+        </section>
+
+        <section id="conceptual-connections">
+          <h2>Conceptual Connections</h2>
+          <p>
+            I often understand an algorithm better by comparing it with one I already know.
+            Here are two analogies from my study notes.
+          </p>
+          <article class="item">
+            <h3>Residual learning and advantage estimation</h3>
             <p>
-              Record the projects I have done.
+              Both ideas make me ask what the reference point is. In a ResNet block
+              with an identity shortcut, the residual describes a change to the input.
+              In reinforcement learning, the advantage of an action is the difference
+              between its expected return and the expected return under the policy
+              from the same state.
             </p>
           </article>
-          
           <article class="item">
-            <h3>
-              <a href="https://github.com/cyfan688/RL-Lab">RL Lab</a>
-            </h3>
+            <h3>Truncated policy iteration and DQN</h3>
             <p>
-              Implementations and experiments with foundational reinforcement
-              learning algorithms, including PPO and DQN.
-            </p>
-          </article>
-
-          <article class="item">
-            <h3>
-              <a href="https://github.com/cyfan688/reinforcement-learning-notes">
-                Reinforcement Learning Notes
-              </a>
-            </h3>
-            <p>
-              Study notes documenting concepts, derivations, and implementation
-              details from my reinforcement learning journey.
-            </p>
-          </article>
-
-          <article class="item">
-            <h3>
-              <a herf="https://github.com/cyfan688/Machine_Learning_note">
-                Machine Learning Notes
-              </a>
-            </h3>
-            <p>
-              There are various concepts in machine learning that I am interested in,
-              some of which are well-known but unrelated to my projects.
+              Truncated policy iteration improves a policy after a limited number of
+              evaluation steps. DQN also works with incomplete value estimates. It
+              uses the highest predicted action value from a target network to form
+              its update, which connects it more closely to approximate value iteration.
             </p>
           </article>
         </section>
 
-        <section id = "Personal">
-          <h2>Personal ideas: conceptual connection</h2>
-          <p>
-            I enjoy identifying conceptual connections between different algorithms,
-            as these comparisons help me understand not only how an algorithm works,
-            but also why it is designed in a particular way.
-          </p>
-            <ul>
-            <li><strong>residual learning in ResNets and advantage estimation in reinforcement learning.</strong>
-            Although they serve different purposes, both describe a quantity relative to a reference.
-            A ResNet learns a residual relative to an identity mapping, while the advantage function measures the value of an action relative to the expected value of the current state.
-            In policy-gradient methods,
-            using a state-value baseline to estimate the advantage can reduce the variance of the gradient estimator and indicate whether an action performed better or worse than expected.
-            </li>
-            <li>
-              <Strong>Truncated policy iteration and DQN.</Strong>
-              Truncated policy iteration performs only a limited amount of policy evaluation before improving the policy.
-              DQN similarly relies on approximate value updates and periodically refreshes its target network.
-              Both approaches avoid waiting for exact convergence and use partial or delayed updates to balance computational cost and training stability.
-              However, these algorithms are not equivalent, and DQN is more naturally viewed as a form of approximate value iteration.
-              I treat these comparisons as learning intuitions rather than formal theoretical claims, and I continue to revise them as my understanding develops.
-            </li>
-            </ul>
-          </section>
         <!--
           PHOTOS: upload images to the images folder, then remove this comment
           wrapper. Add only photographs that support your academic story.
